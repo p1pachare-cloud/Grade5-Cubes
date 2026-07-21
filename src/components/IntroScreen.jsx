@@ -5,7 +5,7 @@ export default function IntroScreen({ onStart }) {
   return (
     <div className="intro-screen">
       <div className="intro-badge">
-        ✨ Intellia Global • Grade 5 Math
+        Grade 5 Math
       </div>
 
       <h1 className="intro-title">
