@@ -368,80 +368,80 @@ export const QUESTION_BANK = [
   {
     id: "Q6_001", type: "word_problem_vol", world: 5, difficulty: 1,
     length: 4, width: 3, height: 2, volume: 24, missingSlot: "volume", unit: "cm",
-    characterName: "London John", containerName: "shipping crate",
-    questionText: "John is building a shipping crate 4 cm long, 3 cm wide, and 2 cm tall. What is its volume?",
+    characterName: "Wei Ming", containerName: "shipping crate",
+    questionText: "Wei Ming is building a shipping crate 4 cm long, 3 cm wide, and 2 cm tall. What is its volume?",
     visual: "picture", cubeColor: "#1e88e5", options: [18, 20, 24, 28], correctAnswer: 24,
     hint1: "Multiply length × width × height.", hint2: "4 × 3 = 12; 12 × 2 = 24!", explanation: "4 × 3 × 2 = 24 cubic centimetres."
   },
   {
     id: "Q6_002", type: "word_problem_vol", world: 5, difficulty: 1,
     length: 5, width: 4, height: 3, volume: 60, missingSlot: "volume", unit: "cm",
-    characterName: "Sarah", containerName: "toy box",
-    questionText: "Sarah packs a toy box 5 cm long, 4 cm wide, and 3 cm tall. What is the total volume?",
+    characterName: "Wei Ming", containerName: "toy box",
+    questionText: "Wei Ming packs a toy box 5 cm long, 4 cm wide, and 3 cm tall. What is the total volume?",
     visual: "picture", cubeColor: "#1e88e5", options: [45, 55, 60, 65], correctAnswer: 60,
     hint1: "5 × 4 = 20.", hint2: "20 × 3 = 60!", explanation: "5 × 4 × 3 = 60 cubic centimetres."
   },
   {
     id: "Q6_003", type: "word_problem_vol", world: 5, difficulty: 2,
     length: 6, width: 3, height: 4, volume: 72, missingSlot: "volume", unit: "cm",
-    characterName: "Priya", containerName: "spice chest",
-    questionText: "Priya stores spices in a box 6 cm long, 3 cm wide, and 4 cm tall. Calculate the volume.",
+    characterName: "Wei Ming", containerName: "spice chest",
+    questionText: "Wei Ming stores spices in a box 6 cm long, 3 cm wide, and 4 cm tall. Calculate the volume.",
     visual: "picture", cubeColor: "#1e88e5", options: [64, 70, 72, 80], correctAnswer: 72,
     hint1: "6 × 3 = 18.", hint2: "18 × 4 = 72!", explanation: "6 × 3 × 4 = 72 cubic centimetres."
   },
   {
     id: "Q6_004", type: "word_problem_vol", world: 5, difficulty: 2,
     length: 8, width: 5, height: 2, volume: 80, missingSlot: "volume", unit: "cm",
-    characterName: "Lucas", containerName: "cargo box",
-    questionText: "Lucas builds a cargo box 8 cm long, 5 cm wide, and 2 cm high. What is its volume?",
+    characterName: "Wei Ming", containerName: "cargo box",
+    questionText: "Wei Ming builds a cargo box 8 cm long, 5 cm wide, and 2 cm high. What is its volume?",
     visual: "picture", cubeColor: "#1e88e5", options: [70, 75, 80, 85], correctAnswer: 80,
     hint1: "8 × 5 = 40.", hint2: "40 × 2 = 80!", explanation: "8 × 5 × 2 = 80 cubic centimetres."
   },
   {
     id: "Q6_005", type: "word_problem_vol", world: 5, difficulty: 2,
     length: 7, width: 4, height: 3, volume: 84, missingSlot: "volume", unit: "cm",
-    characterName: "Ahmed", containerName: "gift package",
-    questionText: "Ahmed wraps a gift package measuring 7 cm by 4 cm by 3 cm. What is its volume?",
+    characterName: "Wei Ming", containerName: "gift package",
+    questionText: "Wei Ming wraps a gift package measuring 7 cm by 4 cm by 3 cm. What is its volume?",
     visual: "picture", cubeColor: "#1e88e5", options: [76, 80, 84, 90], correctAnswer: 84,
     hint1: "7 × 4 = 28.", hint2: "28 × 3 = 84!", explanation: "7 × 4 × 3 = 84 cubic centimetres."
   },
   {
     id: "Q6_006", type: "word_problem_vol", world: 5, difficulty: 3,
     length: 9, width: 5, height: 2, volume: 90, missingSlot: "volume", unit: "cm",
-    characterName: "Sofia", containerName: "aquarium tank",
-    questionText: "Sofia builds a mini aquarium 9 cm long, 5 cm wide, and 2 cm deep. What is the capacity?",
+    characterName: "Wei Ming", containerName: "aquarium tank",
+    questionText: "Wei Ming builds a mini aquarium 9 cm long, 5 cm wide, and 2 cm deep. What is the capacity?",
     visual: "picture", cubeColor: "#1e88e5", options: [80, 85, 90, 100], correctAnswer: 90,
     hint1: "9 × 5 = 45.", hint2: "45 × 2 = 90!", explanation: "9 × 5 × 2 = 90 cubic centimetres."
   },
   {
     id: "Q6_007", type: "word_problem_vol", world: 5, difficulty: 3,
     length: 10, width: 4, height: 3, volume: 120, missingSlot: "volume", unit: "cm",
-    characterName: "Liam", containerName: "model skyscraper block",
-    questionText: "Liam stacks brick layers 10 long, 4 wide, and 3 high for a model building. Find volume.",
+    characterName: "Wei Ming", containerName: "model skyscraper block",
+    questionText: "Wei Ming stacks brick layers 10 long, 4 wide, and 3 high for a model building. Find volume.",
     visual: "picture", cubeColor: "#1e88e5", options: [110, 115, 120, 130], correctAnswer: 120,
     hint1: "10 × 4 = 40.", hint2: "40 × 3 = 120!", explanation: "10 × 4 × 3 = 120 cubic centimetres."
   },
   {
     id: "Q6_008", type: "word_problem_vol", world: 5, difficulty: 3,
     length: 8, width: 6, height: 3, volume: 144, missingSlot: "volume", unit: "cm",
-    characterName: "Mia", containerName: "cereal box",
-    questionText: "Mia designs a box 8 cm long, 6 cm wide, and 3 cm tall. What is the volume?",
+    characterName: "Wei Ming", containerName: "cereal box",
+    questionText: "Wei Ming designs a box 8 cm long, 6 cm wide, and 3 cm tall. What is the volume?",
     visual: "picture", cubeColor: "#1e88e5", options: [136, 140, 144, 150], correctAnswer: 144,
     hint1: "8 × 6 = 48.", hint2: "48 × 3 = 144!", explanation: "8 × 6 × 3 = 144 cubic centimetres."
   },
   {
     id: "Q6_009", type: "word_problem_vol", world: 5, difficulty: 3,
     length: 11, width: 4, height: 4, volume: 176, missingSlot: "volume", unit: "cm",
-    characterName: "Carlos", containerName: "storage crate",
-    questionText: "Carlos packs a crate 11 cm long, 4 cm wide, and 4 cm high. What is its volume?",
+    characterName: "Wei Ming", containerName: "storage crate",
+    questionText: "Wei Ming packs a crate 11 cm long, 4 cm wide, and 4 cm high. What is its volume?",
     visual: "picture", cubeColor: "#1e88e5", options: [160, 170, 176, 184], correctAnswer: 176,
     hint1: "11 × 4 = 44.", hint2: "44 × 4 = 176!", explanation: "11 × 4 × 4 = 176 cubic centimetres."
   },
   {
     id: "Q6_010", type: "word_problem_vol", world: 5, difficulty: 3,
     length: 12, width: 5, height: 4, volume: 240, missingSlot: "volume", unit: "cm",
-    characterName: "Fatima", containerName: "shipping container",
-    questionText: "Fatima measures a shipping box 12 cm long, 5 cm wide, and 4 cm tall. Calculate volume.",
+    characterName: "Wei Ming", containerName: "shipping container",
+    questionText: "Wei Ming measures a shipping box 12 cm long, 5 cm wide, and 4 cm tall. Calculate volume.",
     visual: "picture", cubeColor: "#1e88e5", options: [220, 230, 240, 250], correctAnswer: 240,
     hint1: "12 × 5 = 60.", hint2: "60 × 4 = 240!", explanation: "12 × 5 × 4 = 240 cubic centimetres."
   },
@@ -450,9 +450,9 @@ export const QUESTION_BANK = [
   {
     id: "Q7_001", type: "word_problem_cmp", world: 6, difficulty: 1,
     length: 3, width: 3, height: 3, volume: 27, missingSlot: "volume", unit: "cm",
-    questionText: "Sarah's box is 3×3×3 (vol=27). Mike's box is 4×2×2 (vol=16). Whose box has larger volume?",
-    visual: "picture", cubeColor: "#546e7a", options: ["Sarah", "Mike", "Both equal", "Cannot tell"], correctAnswer: "Sarah",
-    hint1: "Compare 27 cubic units vs 16 cubic units.", hint2: "27 is greater than 16!", explanation: "Sarah's box (27) is larger than Mike's (16)."
+    questionText: "Wei Ming's box is 3×3×3 (vol=27). Box B is 4×2×2 (vol=16). Whose box has larger volume?",
+    visual: "picture", cubeColor: "#546e7a", options: ["Wei Ming", "Box B", "Both equal", "Cannot tell"], correctAnswer: "Wei Ming",
+    hint1: "Compare 27 cubic units vs 16 cubic units.", hint2: "27 is greater than 16!", explanation: "Wei Ming's box (27) is larger than Box B (16)."
   },
   {
     id: "Q7_002", type: "word_problem_cmp", world: 6, difficulty: 1,
@@ -478,9 +478,9 @@ export const QUESTION_BANK = [
   {
     id: "Q7_005", type: "word_problem_cmp", world: 6, difficulty: 2,
     length: 6, width: 4, height: 3, volume: 72, missingSlot: "volume", unit: "cm",
-    questionText: "Emma's chest is 6×4×3 (72 cm³). Liam's chest is 7×3×3 (63 cm³). Who has more space?",
-    visual: "picture", cubeColor: "#546e7a", options: ["Emma", "Liam", "Equal", "Neither"], correctAnswer: "Emma",
-    hint1: "72 vs 63.", hint2: "72 > 63!", explanation: "Emma's chest has 72 cm³, which is greater than 63 cm³."
+    questionText: "Wei Ming's chest is 6×4×3 (72 cm³). Chest B is 7×3×3 (63 cm³). Who has more space?",
+    visual: "picture", cubeColor: "#546e7a", options: ["Wei Ming", "Chest B", "Equal", "Neither"], correctAnswer: "Wei Ming",
+    hint1: "72 vs 63.", hint2: "72 > 63!", explanation: "Wei Ming's chest has 72 cm³, which is greater than 63 cm³."
   },
   {
     id: "Q7_006", type: "word_problem_cmp", world: 6, difficulty: 3,

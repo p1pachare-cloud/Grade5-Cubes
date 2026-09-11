@@ -21,15 +21,15 @@ export default function ReflectPhase({ onRestart, audioEnabled, userStats = {} }
         🏆
       </div>
 
-      <h2 style={{ fontSize: '2rem', color: '#ffc107', fontFamily: 'Fredoka, sans-serif', marginBottom: '8px' }}>
+      <h2 style={{ fontSize: '2.4rem', color: '#ffc107', fontFamily: 'Fredoka, sans-serif', marginBottom: '10px' }}>
         Expedition Completed!
       </h2>
 
       <Mascot icon="🦉" mood="celebrating" message="You are an official Cubes & Volume Master!" />
 
       {/* Stamped Explorer Passport */}
-      <div className="glass-card reflect-card" style={{ margin: '14px 0', border: '1px solid rgba(255, 193, 7, 0.3)' }}>
-        <h3 style={{ fontFamily: 'Fredoka, sans-serif', color: '#ffc107', marginBottom: '12px', textAlign: 'center' }}>
+      <div className="glass-card reflect-card" style={{ margin: '14px 0', border: '1.5px solid rgba(255, 193, 7, 0.4)' }}>
+        <h3 style={{ fontFamily: 'Fredoka, sans-serif', color: '#ffc107', marginBottom: '14px', textAlign: 'center', fontSize: '1.4rem' }}>
           🛂 Explorer World Passport
         </h3>
         <div style={{ display: 'flex', justifyContent: 'center', gap: '10px', flexWrap: 'wrap' }}>
@@ -37,16 +37,16 @@ export default function ReflectPhase({ onRestart, audioEnabled, userStats = {} }
             <div
               key={i}
               style={{
-                width: '42px',
-                height: '42px',
+                width: '46px',
+                height: '46px',
                 borderRadius: '50%',
                 background: 'rgba(255,255,255,0.08)',
                 border: '2px solid #ffc107',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                fontSize: '1.4rem',
-                boxShadow: '0 0 12px rgba(255, 193, 7, 0.2)'
+                fontSize: '1.5rem',
+                boxShadow: '0 0 12px rgba(255, 193, 7, 0.25)'
               }}
               title={`World ${i + 1} Stamped!`}
             >
@@ -58,10 +58,10 @@ export default function ReflectPhase({ onRestart, audioEnabled, userStats = {} }
 
       {/* Reflection Journal */}
       <div className="glass-card reflect-card" style={{ margin: '12px 0', textAlign: 'left' }}>
-        <h4 style={{ color: '#ffc107', fontFamily: 'Fredoka, sans-serif', marginBottom: '8px' }}>
+        <h4 style={{ color: '#ffc107', fontFamily: 'Fredoka, sans-serif', marginBottom: '10px', fontSize: '1.25rem' }}>
           📓 Journal Reflection Prompt:
         </h4>
-        <p style={{ color: 'rgba(255,255,255,0.85)', fontSize: '0.95rem', marginBottom: '12px' }}>
+        <p style={{ color: 'rgba(255,255,255,0.92)', fontSize: '1.1rem', marginBottom: '14px', fontWeight: 600, lineHeight: 1.45 }}>
           "Can you build a box of volume 24 in your head? What length, width, and height dimensions did you pick?"
         </p>
         <textarea
@@ -72,13 +72,14 @@ export default function ReflectPhase({ onRestart, audioEnabled, userStats = {} }
           style={{
             width: '100%',
             borderRadius: '12px',
-            border: '1px solid rgba(255,255,255,0.2)',
-            background: 'rgba(0,0,0,0.25)',
+            border: '1.5px solid rgba(255,255,255,0.25)',
+            background: 'rgba(0,0,0,0.3)',
             color: '#ffffff',
-            padding: '12px',
-            fontSize: '0.95rem',
+            padding: '14px',
+            fontSize: '1.1rem',
             fontFamily: 'Nunito, sans-serif',
-            marginBottom: '8px'
+            marginBottom: '10px',
+            fontWeight: 600
           }}
         />
         <button

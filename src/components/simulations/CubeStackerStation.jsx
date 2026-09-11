@@ -108,7 +108,7 @@ export default function CubeStackerStation({ onComplete }) {
       <div style={{ margin: '8px 0', width: '100%' }}>
         <h4 style={{ color: 'rgba(255,255,255,0.7)', fontSize: '0.88rem', marginBottom: '4px' }}>3D Live Render Preview:</h4>
         <div style={{ height: '120px', display: 'flex', justifyContent: 'center' }}>
-          <CubeStackDiagram length={target.length} width={target.width} height={target.height} cubeColor="#e91e63" animated size="medium" showFormulaLabel={false} />
+          <CubeStackDiagram length={target.length} width={target.width} height={target.height} placedCubes={placed} cubeColor="#e91e63" animated size="medium" showFormulaLabel={false} />
         </div>
       </div>
 

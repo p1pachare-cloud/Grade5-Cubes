@@ -24,30 +24,49 @@ export default function CubeStackDiagram({
   length = 3,
   width = 2,
   height = 2,
+  placedCubes = null,
   missingSlot = null,
   cubeColor = '#7c5cbf',
   animated = false,
   size = 'medium',
   showFormulaLabel = true
 }) {
-  const edge = size === 'story' ? 32 : size === 'large' ? 34 : size === 'medium' ? 26 : 18;
+  const edge = size === 'story' ? 34 : size === 'large' ? 36 : size === 'medium' ? 30 : 22;
 
   const isoX = (x, y) => (x - y) * edge * 0.866;
   const isoY = (x, y, z) => (x + y) * edge * 0.5 - z * edge;
 
-  const cubes = [];
-  for (let z = 0; z < height; z++) {
-    for (let y = 0; y < width; y++) {
-      for (let x = 0; x < length; x++) {
-        cubes.push({ x, y, z });
+  let cubes = [];
+  if (placedCubes) {
+    if (placedCubes instanceof Set) {
+      placedCubes.forEach((key) => {
+        const parts = String(key).split(',').map(Number);
+        if (parts.length === 3 && !parts.some(isNaN)) {
+          cubes.push({ x: parts[0], y: parts[1], z: parts[2] });
+        }
+      });
+    } else if (Array.isArray(placedCubes)) {
+      cubes = placedCubes.map(c => ({ x: c.x, y: c.y, z: c.z }));
+    }
+  } else {
+    for (let z = 0; z < height; z++) {
+      for (let y = 0; y < width; y++) {
+        for (let x = 0; x < length; x++) {
+          cubes.push({ x, y, z });
+        }
       }
     }
   }
 
   cubes.sort((a, b) => (a.x + a.y - a.z) - (b.x + b.y - b.z));
 
-  const svgWidth = Math.max((length + width) * edge * 0.866 + 80, 240);
-  const svgHeight = Math.max((length + width) * edge * 0.5 + height * edge + 80, 180);
+  const structWidth = (length + width) * edge * 0.866;
+  const structHeight = (length + width) * edge * 0.5 + height * edge;
+  const formulaPadding = showFormulaLabel ? 42 : 0;
+  const svgWidth = Math.max(structWidth + 80, 280);
+  const svgHeight = Math.max(structHeight + formulaPadding + 40, 220);
+  const originX = svgWidth / 2;
+  const originY = height * edge + 25;
 
   const topFacePoints = (px, py) => `${px},${py - edge} ${px + edge * 0.866},${py - edge * 0.5} ${px},${py} ${px - edge * 0.866},${py - edge * 0.5}`;
   const leftFacePoints = (px, py) => `${px - edge * 0.866},${py - edge * 0.5} ${px},${py} ${px},${py + edge} ${px - edge * 0.866},${py + edge * 0.5}`;
@@ -58,12 +77,12 @@ export default function CubeStackDiagram({
   const colorRight = cubeColor;
 
   return (
-    <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', width: '100%', height: '100%' }}>
+    <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', width: '100%', height: '100%', overflow: 'visible' }}>
       <svg
         viewBox={`0 0 ${svgWidth} ${svgHeight}`}
-        style={{ width: '100%', height: '100%', maxHeight: size === 'story' ? '200px' : 'auto', filter: 'drop-shadow(0 8px 20px rgba(0,0,0,0.5))' }}
+        style={{ width: '100%', height: '100%', maxHeight: size === 'story' ? '220px' : '260px', overflow: 'visible', filter: 'drop-shadow(0 8px 24px rgba(0,0,0,0.55))' }}
       >
-        <g transform={`translate(${svgWidth / 2}, ${svgHeight - 45})`}>
+        <g transform={`translate(${originX}, ${originY})`}>
           {cubes.map((c, i) => {
             const px = isoX(c.x, c.y);
             const py = isoY(c.x, c.y, c.z);
@@ -71,27 +90,39 @@ export default function CubeStackDiagram({
               <g
                 key={i}
                 className={animated ? 'cube-pop' : ''}
-                style={animated ? { animationDelay: `${i * 25}ms` } : {}}
+                style={animated ? { animationDelay: `${i * 20}ms` } : {}}
               >
-                <polygon points={topFacePoints(px, py)} fill={colorTop} stroke="rgba(255,255,255,0.35)" strokeWidth="0.8" opacity="0.95" />
-                <polygon points={leftFacePoints(px, py)} fill={colorLeft} stroke="rgba(255,255,255,0.35)" strokeWidth="0.8" opacity="0.95" />
-                <polygon points={rightFacePoints(px, py)} fill={colorRight} stroke="rgba(255,255,255,0.35)" strokeWidth="0.8" opacity="0.95" />
+                <polygon points={topFacePoints(px, py)} fill={colorTop} stroke="rgba(255,255,255,0.4)" strokeWidth="1" opacity="0.95" />
+                <polygon points={leftFacePoints(px, py)} fill={colorLeft} stroke="rgba(255,255,255,0.4)" strokeWidth="1" opacity="0.95" />
+                <polygon points={rightFacePoints(px, py)} fill={colorRight} stroke="rgba(255,255,255,0.4)" strokeWidth="1" opacity="0.95" />
               </g>
             );
           })}
         </g>
         {showFormulaLabel && (
-          <text
-            x={svgWidth / 2}
-            y={svgHeight - 10}
-            textAnchor="middle"
-            fontSize="16"
-            fill="#ffc107"
-            fontWeight="bold"
-            fontFamily="Fredoka, sans-serif"
-          >
-            {`${missingSlot === 'length' ? '?' : length} × ${missingSlot === 'width' ? '?' : width} × ${missingSlot === 'height' ? '?' : height} = ${missingSlot === 'volume' ? '?' : length * width * height} units³`}
-          </text>
+          <g>
+            <rect
+              x={svgWidth / 2 - 110}
+              y={svgHeight - 34}
+              width="220"
+              height="30"
+              rx="15"
+              fill="rgba(10, 10, 46, 0.92)"
+              stroke="#ffc107"
+              strokeWidth="1.5"
+            />
+            <text
+              x={svgWidth / 2}
+              y={svgHeight - 14}
+              textAnchor="middle"
+              fontSize="15"
+              fill="#ffc107"
+              fontWeight="800"
+              fontFamily="Fredoka, sans-serif"
+            >
+              {`${missingSlot === 'length' ? '?' : length} × ${missingSlot === 'width' ? '?' : width} × ${missingSlot === 'height' ? '?' : height} = ${missingSlot === 'volume' ? '?' : length * width * height} units³`}
+            </text>
+          </g>
         )}
       </svg>
     </div>

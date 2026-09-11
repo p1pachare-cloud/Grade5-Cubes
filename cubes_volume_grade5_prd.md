@@ -23,7 +23,7 @@ The module follows Intellia's **5-phase learner journey**, framed as a **round-t
 - **Phase 2 — WONDER** → Curiosity hook
 - **Phase 3 — STORY** → Narrative-based concept introduction (global cast of characters)
 - **Phase 4 — SIMULATE** → Sandbox-style interactive simulation (3 stations)
-- **Phase 5 — PLAY** → IntelliPlay™ gamified practice (100 randomised questions across 10 country-themed "worlds")
+- **Phase 5 — PRACTICE** → IntelliPlay™ gamified practice (100 randomised questions across 10 country-themed "worlds")
 - **Phase 6 — REFLECT** → Journal / LearnFlow AI prompt + completion badge + global leaderboard entry
 
 ---

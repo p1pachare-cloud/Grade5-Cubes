@@ -2,9 +2,9 @@ export const STORY_PANELS = [
   {
     id: 1,
     title: 'A New Expedition Begins',
-    text: 'John and his friend Mike are building a model shipping crate for a school project.',
-    audioText: 'John and his friend Mike are building a model shipping crate for a school project.',
-    speaker: 'John & Mike',
+    text: 'Wei Ming and his classmate are building a model shipping crate for a school project.',
+    audioText: 'Wei Ming and his classmate are building a model shipping crate for a school project.',
+    speaker: 'Wei Ming',
     length: 3, width: 2, height: 2,
     cubeColor: '#4a90e2',
     icon: '📦',
@@ -15,7 +15,7 @@ export const STORY_PANELS = [
     title: 'Sizing Up the Crate',
     text: 'The crate is three cubes long, two cubes wide, and two cubes tall.',
     audioText: 'The crate is three cubes long, two cubes wide, and two cubes tall.',
-    speaker: 'Mike',
+    speaker: 'Wei Ming',
     length: 3, width: 2, height: 2,
     cubeColor: '#4a90e2',
     icon: '📏',
@@ -26,7 +26,7 @@ export const STORY_PANELS = [
     title: 'Counting by Layers',
     text: 'Layer one has three times two, which is six cubes. There are two layers. Six plus six is twelve!',
     audioText: 'Layer one has three times two, which is six cubes. There are two layers. Six plus six is twelve!',
-    speaker: 'John',
+    speaker: 'Wei Ming',
     length: 3, width: 2, height: 2,
     cubeColor: '#6fcf97',
     icon: '📊',
@@ -45,10 +45,10 @@ export const STORY_PANELS = [
   },
   {
     id: 5,
-    title: 'Yuki in Tokyo',
-    text: "Now Mike's cousin Yuki in Tokyo checks a perfect cube box. Every side is three centimetres.",
-    audioText: "Now Mike's cousin Yuki in Tokyo checks a perfect cube box. Every side is three centimetres.",
-    speaker: 'Yuki',
+    title: 'Wei Ming in Tokyo',
+    text: 'Now Wei Ming checks a perfect cube box in Tokyo. Every side is three centimetres.',
+    audioText: 'Now Wei Ming checks a perfect cube box in Tokyo. Every side is three centimetres.',
+    speaker: 'Wei Ming',
     length: 3, width: 3, height: 3,
     cubeColor: '#e91e63',
     icon: '🇯🇵',
@@ -59,10 +59,11 @@ export const STORY_PANELS = [
     title: 'The Cube Formula',
     text: 'Three times three times three is twenty seven cubic centimetres!',
     audioText: 'Three times three times three is twenty seven cubic centimetres!',
-    speaker: 'Yuki',
+    speaker: 'Wei Ming',
     length: 3, width: 3, height: 3,
     cubeColor: '#e91e63',
     icon: '🎉',
     image: '/assets/story/6.png'
   }
 ];
+

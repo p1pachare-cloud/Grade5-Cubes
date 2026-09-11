@@ -4,6 +4,7 @@ import CubeStackDiagram from '../shared/CubeStackDiagram';
 import Mascot from '../shared/Mascot';
 import { useAudio } from '../../hooks/useAudio';
 import { storyPanelNarration } from '../../utils/narration';
+import { playClickSFX } from '../../utils/audio';
 
 export default function StoryPhase({ onComplete, audioEnabled }) {
   const [panelIndex, setPanelIndex] = useState(0);
@@ -17,6 +18,7 @@ export default function StoryPhase({ onComplete, audioEnabled }) {
   }, [panelIndex, speak, stop]);
 
   const handleNext = () => {
+    playClickSFX();
     if (panelIndex < STORY_PANELS.length - 1) {
       setPanelIndex(panelIndex + 1);
     } else {
@@ -25,6 +27,7 @@ export default function StoryPhase({ onComplete, audioEnabled }) {
   };
 
   const handlePrev = () => {
+    playClickSFX();
     if (panelIndex > 0) {
       setPanelIndex(panelIndex - 1);
     }
@@ -65,12 +68,12 @@ export default function StoryPhase({ onComplete, audioEnabled }) {
               position: 'absolute',
               top: '12px',
               right: '14px',
-              background: 'rgba(10, 10, 46, 0.75)',
-              border: '1px solid rgba(255,255,255,0.18)',
+              background: 'rgba(10, 10, 46, 0.85)',
+              border: '1px solid rgba(255,193,7,0.4)',
               borderRadius: '20px',
-              padding: '4px 12px',
-              fontSize: '0.82rem',
-              fontWeight: 700,
+              padding: '6px 14px',
+              fontSize: '0.95rem',
+              fontWeight: 800,
               color: '#ffc107',
               backdropFilter: 'blur(8px)',
               fontFamily: 'Fredoka, sans-serif'
@@ -83,15 +86,15 @@ export default function StoryPhase({ onComplete, audioEnabled }) {
         {/* Clean Story Content Area */}
         <div className="story-content">
           <h2 className="story-title">
-            {currentPanel.title}
+            <strong>{currentPanel.title}</strong>
           </h2>
 
           <p className="story-body">
-            {currentPanel.text}
+            <strong>{currentPanel.text}</strong>
           </p>
 
           <div className="story-highlight">
-            🤔 {currentPanel.length} × {currentPanel.width} × {currentPanel.height} unit cubes – how many cubes in total?
+            🤔 <strong>{currentPanel.length} × {currentPanel.width} × {currentPanel.height} unit cubes</strong> – how many cubes in total?
           </div>
 
           <Mascot icon="🦉" mood="happy" message={`${currentPanel.speaker} is calculating the total volume!`} />
@@ -115,11 +118,14 @@ export default function StoryPhase({ onComplete, audioEnabled }) {
                   key={i}
                   type="button"
                   className={`story-dot ${i === panelIndex ? 'active' : ''}`}
-                  onClick={() => setPanelIndex(i)}
+                  onClick={() => {
+                    playClickSFX();
+                    setPanelIndex(i);
+                  }}
                 />
               ))}
             </div>
-            <div style={{ fontSize: '0.72rem', color: 'rgba(255,255,255,0.4)', fontWeight: 700, marginTop: '2px' }}>
+            <div style={{ fontSize: '0.88rem', color: 'rgba(255,255,255,0.75)', fontWeight: 800, marginTop: '2px' }}>
               {panelIndex + 1} / {STORY_PANELS.length}
             </div>
           </div>
@@ -136,3 +142,4 @@ export default function StoryPhase({ onComplete, audioEnabled }) {
     </div>
   );
 }
+

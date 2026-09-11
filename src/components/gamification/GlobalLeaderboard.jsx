@@ -3,8 +3,7 @@ import React from 'react';
 const DUMMY_LEADERBOARD = [
   { rank: 1, name: 'Sora K. (Tokyo)', xp: 450, avatar: '🦊' },
   { rank: 2, name: 'Amira M. (Cairo)', xp: 390, avatar: '🦁' },
-  { rank: 3, name: 'Leo P. (Paris)', xp: 340, avatar: '🦉' },
-  { rank: 4, name: 'You (Explorer)', xp: 180, avatar: '🚀', isUser: true }
+  { rank: 3, name: 'Wei Ming (Explorer)', xp: 340, avatar: '🚀', isUser: true }
 ];
 
 export default function GlobalLeaderboard({ userXP = 180 }) {
